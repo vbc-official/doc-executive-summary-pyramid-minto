@@ -1,0 +1,17 @@
+{
+  "name": "doc-executive-summary-pyramid-minto",
+  "displayName": "Writing Executive Summaries Using the Minto Pyramid Principle (BLUF) (Viết Executive Summary theo nguyên lý Kim tự tháp Minto (BLUF))",
+  "version": "1.0.0",
+  "author": {
+    "name": "Vietnam Enterprise Community Development Co., Ltd. (VBC)",
+    "url": "https://github.com/vbc-official"
+  },
+  "repository": "https://github.com/vbc-official/doc-executive-summary-pyramid-minto",
+  "homepage": "https://github.com/vbc-official",
+  "description": "Writing Executive Summaries Using the Minto Pyramid Principle (BLUF) | Viết Executive Summary theo nguyên lý Kim tự tháp Minto (BLUF) - Cấu trúc bản tóm tắt điều hành và hồ sơ quyết",
+  "logo": "assets/icon.svg",
+  "suggestedPrompts": [
+    "Apply doc-executive-summary-pyramid-minto (Viết Executive Summary theo nguyên lý Kim tự tháp Minto (BLUF)) to my current task",
+    "Validate inputs and checklist for doc-executive-summary-pyramid-minto"
+  ]
+}
